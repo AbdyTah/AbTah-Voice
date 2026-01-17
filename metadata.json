@@ -1,0 +1,7 @@
+{
+  "name": "AbTah AI Voice Generator",
+  "description": "A high-performance neural TTS platform powered by Gemini 2.5, featuring natural prosody, voice cloning-like capabilities, and professional audio export.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
